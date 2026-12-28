@@ -1,0 +1,1 @@
+ALTER TABLE auth_sessions MODIFY id VARCHAR(36) NOT NULL;

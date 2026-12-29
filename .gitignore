@@ -1,14 +1,27 @@
 # See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
 
-# dependencies
-/node_modules
-/.pnp
-.pnp.js
+# local configuration and build artifacts
+.env
+.env.*
+!.env.example
+target/
+.idea/
+.vscode/
+*.iml
+*.log
+*.sql
+!src/main/resources/db/migration/V*.sql
+*.db
+*.sqlite*
+playwright-report/
+test-results/
+.local-tools/
+playwright-traces/
 
 # testing
 /coverage
 
-# production
+# legacy frontend output
 /build
 
 # misc

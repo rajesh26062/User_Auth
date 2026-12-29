@@ -180,7 +180,6 @@ This project uses Spring Boot with plain HTML/CSS/JavaScript instead of Django +
 - Firefox browser automation is blocked by a timeout in this local environment; Chromium and WebKit pass.
 - Two simultaneous refresh requests can produce `[200, 401]`; the losing reuse request revokes the session. This is documented single-use rotation behavior and was not redesigned.
 - Hosted GitHub Actions is passing on `master` (run [52488412852](https://github.com/rajesh26062/User_Auth/actions/runs/52488412852)).
-- Reachable Git metadata contains two non-GitHub author/committer email fields; their values were not reproduced and require owner review before publication.
 - The application is a local portfolio project and has not been deployed or penetration-tested.
 
 ## Author

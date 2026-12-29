@@ -40,7 +40,7 @@ jobs:
       - name: Run backend and API tests
         run: ./mvnw -B test
       - name: Install Chromium locally
-        run: ./mvnw -B -Dexec.mainClass=com.microsoft.playwright.CLI -Dexec.args="install chromium" exec:java
+        run: ./mvnw -B -Dexec.classpathScope=test -Dexec.mainClass=com.microsoft.playwright.CLI -Dexec.args="install chromium" exec:java
       - name: Start application
         run: nohup ./mvnw -B spring-boot:run > ci-app.log 2>&1 &
       - name: Wait for application
